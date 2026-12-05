@@ -2,9 +2,9 @@
 
 What each move of a shared tag brought, newest first. Tools take a change at their next release run.
 
-## On main, not on a tag yet
+## v1 (2026-12-05)
 
-- **Nexus's field limits are checked first** (EDGErepo #1; README, "Nexus's field limits"): `check` and `release` stop before any upload when a file's description is over 255 characters with `{version}` filled in, or its name or version breaks Nexus's limits. A Nexus error shows its whole reason. Waits for the owner's word to move `v1`. Measured with a 7-character version on 2026-11-25, it would stop EDGEwave's second file (`voice`, 304 characters) and EDGEbuilder-cosmic (261); EDGEwave's main file is at 255 exactly.
+- **Nexus's field limits are checked first** (EDGErepo #1; README, "Nexus's field limits"): `check` and `release` stop before any upload when a file's description is over 255 characters with `{version}` filled in, or its name or version breaks Nexus's limits. A Nexus error shows its whole reason. Moved onto `v1` at the owner's word. Measured with a 7-character version on 2026-12-05, it stops EDGEwave's second file (`voice`, 304 characters) and the EDGEbuilder-cosmic worktree (261) until they are shortened; Nexus refuses both at the upload anyway. EDGEwave's main file is at 255 exactly.
 
 ## v1 (2026-11-18)
 
